@@ -1,0 +1,8 @@
+{
+  "quality_fix_version": "2026-04-03-dual-profile-evidence-priors-v1",
+  "spatial_hash": "098ef1e0f75ef0883f02c796f255438389154e2670441d734f8c75563d5fb062",
+  "profiles": [
+    "light",
+    "native"
+  ]
+}
